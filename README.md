@@ -475,7 +475,7 @@ A curated list of recent efficient video generation methods.
 
 ### Scheduler
 * EVODiff: Entropy-aware Variance Optimized Diffusion Inference \
-2024.05 | [Paper](https://arxiv.org/abs/2405.19799) | [Code](https://github.com/sjtu-mmai-lab/EVODiff) | ![GitHub stars](https://img.shields.io/github/stars/sjtu-mmai-lab/EVODiff?style=social)
+2025.09 | [Paper](https://arxiv.org/abs/2509.26096) | [Code](https://github.com/ShiguiLi/EVODiff) | ![GitHub stars](https://img.shields.io/github/stars/ShiguiLi/EVODiff?style=social)
 
 * ContextFlow: Training-Free Video Object Editing via Adaptive Context Enrichment \
 2025.09 | [Paper](https://arxiv.org/abs/2509.17818)
