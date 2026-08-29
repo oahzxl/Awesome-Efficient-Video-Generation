@@ -180,6 +180,9 @@ A curated list of recent efficient video generation methods.
 
 
 ### Caching
+* CachedSearch: Training-Free Cached Exploration for Test-Time Search in Video Diffusion \
+2026.07 | [Paper](https://arxiv.org/abs/2607.23159) | [Code](https://github.com/shreshthsaini/CachedSearch) | ![GitHub stars](https://img.shields.io/github/stars/shreshthsaini/CachedSearch?style=social)
+
 * RAPID^3: Tri-Level Reinforced Acceleration Policies for Diffusion Transformer \
 2025.09 | [Paper](https://arxiv.org/abs/2509.22323)
 
